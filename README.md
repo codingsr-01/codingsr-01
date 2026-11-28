@@ -2,6 +2,7 @@
 
 **PhD student at the University of Calabria**, where I also earned my MSc in Computer Engineering.
 
+[![Website](https://img.shields.io/badge/website-codingsr--01.github.io-1D68C7?logo=githubpages&logoColor=white)](https://codingsr-01.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Silvio%20Raso-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/silvio-raso-4aa496339)
 [![Email](https://img.shields.io/badge/email-silvio.raso%40dimes.unical.it-555?logo=maildotru&logoColor=white)](mailto:silvio.raso@dimes.unical.it)
 

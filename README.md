@@ -9,7 +9,12 @@
 ---
 
 ### Selected projects
-Projects from my MSc in Computer Engineering. Each repository explains how the project works and how to run it. Projects marked 🔒 are group work and are not public yet.
+My MSc thesis and the projects from my MSc in Computer Engineering. Each repository explains how the project works and how to run it. Projects marked 🔒 are not public yet: the thesis, and the group projects.
+
+#### MSc thesis
+| | Project | Highlights | Stack |
+|---|---|---|---|
+| 🔒 | **graph-transformers-msc-thesis** | Four ways of combining **GNNs and Transformers** for node classification on IMDb and ogbn-arxiv, plus an **audit of the thesis code**: 18 of 52 runs only predict the largest class, and none of the 484 edges of the arXiv sample is a real citation | PyTorch Geometric |
 
 #### Machine learning & deep learning
 | | Project | Highlights | Stack |
